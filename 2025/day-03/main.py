@@ -7,9 +7,7 @@ def part1():
     811111111111119
     234234234234278
     818181911112111
-    """.split(
-        "\n"
-    )
+    """.split("\n")
 
     lines = open("../inputs/day-03.txt", "r").readlines()
     total = 0
@@ -33,9 +31,7 @@ def part2():
     lines = """987654321111111
        811111111111119
        234234234234278
-       818181911112111""".split(
-        "\n"
-    )
+       818181911112111""".split("\n")
 
     lines = open("../inputs/day-03.txt", "r").readlines()
     # total = 0
