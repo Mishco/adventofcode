@@ -27,7 +27,8 @@ language of choice.
     - [Python solution for 2024](#python-solution-for-2024)
   - [2025](#2025)
     - [Python solution for 2025](#python-solution-for-2025)
-
+  - [2026](#2026)
+    - [Python solution for 2026](#python-solution-for-2026)
 <!--te-->
 
 ## 2015
@@ -184,3 +185,12 @@ Total: **1660.58ms**
 |  Day 10   | [Part-1](2025/day-10/main.py) | [Part-2](2025/day-10/main.py) |
 |  Day 11   | [Part-1](2025/day-11/main.py) | [Part-2](2025/day-11/main.py) |
 |  Day 12   | [Part-1](2025/day-12/main.py) | [Part-2](2025/day-12/main.py) |
+
+## 2026
+
+### Python solution for 2026
+
+| 🎄 Day 🎄 |           💻 Part 1 💻           |           💻 Part 2 💻           |
+|:---------:|:--------------------------------:|:--------------------------------:|
+|  Day 01   | [Part-1](2026/day-01/main.py) | [Part-2](2026/day-01/main.py) |
+
